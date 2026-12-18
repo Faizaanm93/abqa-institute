@@ -55,8 +55,6 @@
       sx=null;
     },{passive:true});
   }
-})
-
   // Waiting list form: opens the visitor's email app with the signup details.
   var wl=document.getElementById('waitlistForm');
   if(wl){
