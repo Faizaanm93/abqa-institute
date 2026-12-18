@@ -55,4 +55,24 @@
       sx=null;
     },{passive:true});
   }
+})
+
+  // Waiting list form: opens the visitor's email app with the signup details.
+  var wl=document.getElementById('waitlistForm');
+  if(wl){
+    var sel=document.getElementById('wl-course');
+    var pre=new URLSearchParams(window.location.search).get('course');
+    if(pre&&sel){
+      Array.prototype.forEach.call(sel.options,function(o){ if(o.value===pre){ sel.value=pre; } });
+    }
+    wl.addEventListener('submit',function(e){
+      e.preventDefault();
+      var el=wl.elements;
+      if(!el.wlname.value.trim()||!el.wlemail.value.trim()){ return; }
+      var body='Name: '+el.wlname.value.trim()+'\nEmail: '+el.wlemail.value.trim()+'\nProgramme of interest: '+sel.value+'\n\nSent from the Abqa Learning waiting list form.';
+      // Inbox that waiting-list signups go to. Swap this address any time.
+      window.location.href='mailto:faizaanm1993@gmail.com?subject='+encodeURIComponent('Waiting list \u2014 '+sel.value)+'&body='+encodeURIComponent(body);
+      var done=document.getElementById('wlDone'); if(done){ done.hidden=false; }
+    });
+  }
 })();
