@@ -233,8 +233,8 @@ footer .fine{margin-top:24px; font-size:.78rem; color:#6d7f93}
 .portal-btn + .portal-btn{margin-left:10px}
 .access-grid{display:grid; grid-template-columns:1fr 1fr; gap:26px; max-width:840px; margin:34px auto 0; text-align:center}
 .access-card{background:rgba(233,238,245,.045); border:1px solid rgba(176,141,87,.3); border-radius:3px; padding:36px 28px}
-.access-card h3{font-size:1.45rem; margin:0 0 10px}
-.access-card p{color:var(--muted); font-size:.95rem; margin:0 auto 24px; max-width:300px}
+.access-card h3{font-size:1.45rem; margin:0 0 10px; color:#fff}
+.access-card p{color:#c8d3e0; font-size:.95rem; margin:0 auto 24px; max-width:300px}
 @media(max-width:980px){ .portal-btn + .portal-btn{margin-left:0; margin-top:10px} }
 @media(max-width:760px){ .access-grid{grid-template-columns:1fr} }
 
